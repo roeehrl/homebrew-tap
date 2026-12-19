@@ -1,29 +1,29 @@
 # Written by hopsesh's release workflow (scripts/package-manifests.sh); edits are overwritten.
 class Hopsesh < Formula
-  desc "Move Claude Code, Codex and OpenCode sessions between machines and agents"
+  desc "Move Claude Code, Codex, OpenCode and Antigravity sessions between machines"
   homepage "https://github.com/roeehrl/hopsesh"
-  version "0.9.1"
+  version "0.10.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/roeehrl/hopsesh/releases/download/v0.9.1/hopsesh_0.9.1_darwin_arm64.tar.gz"
-      sha256 "1ff7be31ad98a4b120312770bdcd1593a40ea45edb0b46ae95a0b45dd755f93d"
+      url "https://github.com/roeehrl/hopsesh/releases/download/v0.10.0/hopsesh_0.10.0_darwin_arm64.tar.gz"
+      sha256 "4199552ba3555fa82c8d02fb1ad9fe51db3fe541f0eeac2c205df6fa5e02a982"
     end
     on_intel do
-      url "https://github.com/roeehrl/hopsesh/releases/download/v0.9.1/hopsesh_0.9.1_darwin_amd64.tar.gz"
-      sha256 "ef56cb91ce20b2674a762b785d294a0e2d456fae3b77bbac016e27f9940d7ab6"
+      url "https://github.com/roeehrl/hopsesh/releases/download/v0.10.0/hopsesh_0.10.0_darwin_amd64.tar.gz"
+      sha256 "d34bfaf1be1834ccd85945dc180ca9882b90db3dae19d3a233f3c940f244625f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/roeehrl/hopsesh/releases/download/v0.9.1/hopsesh_0.9.1_linux_arm64.tar.gz"
-      sha256 "7e951eb6254db5d47871a8a011003fbcdee5108957cd67d10be1e35df1de2726"
+      url "https://github.com/roeehrl/hopsesh/releases/download/v0.10.0/hopsesh_0.10.0_linux_arm64.tar.gz"
+      sha256 "9829c8638f7f03612857b888237b3b3bf3a5f7cbb82e12990866755986566597"
     end
     on_intel do
-      url "https://github.com/roeehrl/hopsesh/releases/download/v0.9.1/hopsesh_0.9.1_linux_amd64.tar.gz"
-      sha256 "51d34ee091f5a9af3ae29750b151bd3357dad882874101ef6a2b004bfcfaf80d"
+      url "https://github.com/roeehrl/hopsesh/releases/download/v0.10.0/hopsesh_0.10.0_linux_amd64.tar.gz"
+      sha256 "25a64d0f6894a0656901af2678f8bc32ee6ac76d20df0bab37bfbc5ceb01711e"
     end
   end
 
