@@ -2,28 +2,28 @@
 class Hopsesh < Formula
   desc "Move Claude Code, Codex, OpenCode and Antigravity sessions between machines"
   homepage "https://github.com/roeehrl/hopsesh"
-  version "0.11.0"
+  version "0.12.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/roeehrl/hopsesh/releases/download/v0.11.0/hopsesh_0.11.0_darwin_arm64.tar.gz"
-      sha256 "57349ecc711de9652efb03118643d00af1d41b38fb14a2ef4f95a0b2fdbddc6a"
+      url "https://github.com/roeehrl/hopsesh/releases/download/v0.12.0/hopsesh_0.12.0_darwin_arm64.tar.gz"
+      sha256 "4f4c6eb71f357e96a729e831c440e6ae8466a0b4f2a48ccb220976ff5df37934"
     end
     on_intel do
-      url "https://github.com/roeehrl/hopsesh/releases/download/v0.11.0/hopsesh_0.11.0_darwin_amd64.tar.gz"
-      sha256 "adb7c715700b978b1cd565ac9cdbe78236583f04d0f911135ef2bc4a0c4ef0f4"
+      url "https://github.com/roeehrl/hopsesh/releases/download/v0.12.0/hopsesh_0.12.0_darwin_amd64.tar.gz"
+      sha256 "0d6a4bcc4b6b586f42af4621eeace82a91cd8334c05240545896b3230e1784cb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/roeehrl/hopsesh/releases/download/v0.11.0/hopsesh_0.11.0_linux_arm64.tar.gz"
-      sha256 "da2d9ffef039ffed4c070bf0d798c26266d9be9a7a30f59fd75034b2d7179fe5"
+      url "https://github.com/roeehrl/hopsesh/releases/download/v0.12.0/hopsesh_0.12.0_linux_arm64.tar.gz"
+      sha256 "0f80dd29a9e272280fc933fcb9dd7ad9a15a2840be15e3c39585248887e3863d"
     end
     on_intel do
-      url "https://github.com/roeehrl/hopsesh/releases/download/v0.11.0/hopsesh_0.11.0_linux_amd64.tar.gz"
-      sha256 "9b9fe412bd6f9d38bb0b0d109705cc96f11389a248ec994c4811ed97e9c7bdb3"
+      url "https://github.com/roeehrl/hopsesh/releases/download/v0.12.0/hopsesh_0.12.0_linux_amd64.tar.gz"
+      sha256 "a6e25653ea45e150496cce5c01fa39c9f4d27e967728b7fd554a73d0ef9edf10"
     end
   end
 
