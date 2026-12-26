@@ -1,6 +1,6 @@
 cask "ldmanager" do
-  version "0.1.2"
-  sha256 "d10d6d6b2a387100fc14e315bc956ef26e32d49d2ab7054a6fcbac0c3d0cc8af"
+  version "0.1.6"
+  sha256 "116b6f2e18447462831e0a3abf9aff74cae2c13726576f4bea1b20ca1bc7d738"
 
   url "https://github.com/roeehrl/ldmanager/releases/download/v#{version}/LD-Manager.dmg"
   name "LD Manager"
@@ -12,7 +12,8 @@ cask "ldmanager" do
     strategy :github_latest
   end
 
-  depends_on macos: :tahoe
+  auto_updates true
+  depends_on macos: :sequoia
 
   app "LD Manager.app"
   binary "#{appdir}/LD Manager.app/Contents/Helpers/ldm"
