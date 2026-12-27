@@ -1,6 +1,6 @@
 cask "ldmanager" do
-  version "0.1.6"
-  sha256 "116b6f2e18447462831e0a3abf9aff74cae2c13726576f4bea1b20ca1bc7d738"
+  version "0.1.7"
+  sha256 "0dc247564289b5266262e736c0eea1dd823b8a48c1370c14ae459b2f7759b3ff"
 
   url "https://github.com/roeehrl/ldmanager/releases/download/v#{version}/LD-Manager.dmg"
   name "LD Manager"
